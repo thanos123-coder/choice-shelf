@@ -1,0 +1,19 @@
+{
+  "name": "choice-shelf",
+  "version": "0.2.0",
+  "description": "Help pantry organizers divide stock across pickup sessions so late arrivals retain a choice of items.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "choice-shelf": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "stock": [
+    {
+      "item": "Peas",
+      "category": "Vegetables",
+      "units": 4
+    },
+    {
+      "item": "Corn",
+      "category": "Vegetables",
+      "units": 2
+    },
+    {
+      "item": "Rice",
+      "category": "Grains",
+      "units": 11
+    },
+    {
+      "item": "Soap",
+      "category": "Supplies",
+      "units": 1
+    }
+  ],
+  "sessions": [
+    {
+      "session": "Morning",
+      "visits": 6
+    },
+    {
+      "session": "Evening",
+      "visits": 3
+    }
+  ]
+}

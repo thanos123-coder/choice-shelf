@@ -1,0 +1,33 @@
+{
+  "name": "Choice Shelf",
+  "slug": "choice-shelf",
+  "job": "Help pantry organizers divide stock across pickup sessions so late arrivals retain a choice of items.",
+  "category": "Community operations",
+  "color": "#275898",
+  "tint": "#e4effe",
+  "story": "A pantry coordinator wants later pickup sessions to retain variety. With six units of one category and expected visits of six then three, a proportional reserve sends four units to the first session and two to the second. Unrestricted early pickup could consume all six.",
+  "tables": {
+    "stock": "Use one row per item code with category and units in whole individual packages. Multiple items can share a category.",
+    "sessions": "Use a unique session label in opening order and visits as the expected whole visitor count. At least one session must expect visitors."
+  },
+  "method": "Assume each visitor could take one unit per category. Cap each category’s distribution at total visits. Divide available units by visitor shares, round down and give leftovers to the largest fractional shares, breaking ties in session order. Fill those quotas from items in stock order. Compare with consuming each category in session order up to each visit count.",
+  "handoff": "Use allocations to stage items, variety to compare available category counts under both policies and surplus for unassigned packages. Change the late session forecast to see which categories disappear first.",
+  "limits": "An available category may have only one package. The model describes a staging plan. Guest preferences, individual access and actual choices remain unknown.",
+  "checks": "Six units across six and three visits split four and two. A zero-visit session receives nothing. More units than total visits leave a positive surplus.",
+  "pilot": "For one pickup day, compare categories present at each opening, later stockouts and remaining packages with the usual arrangement.",
+  "review": {
+    "change": "Added counts of sessions that gain, lose or retain their range of items, plus a warning count for losses in any category.",
+    "guide": "Check varietySummary before switching packing plans. Follow sessionsLosing and losingAnyCategory to sessionChanges, then use itemVariety to locate the affected categories.",
+    "test": "Three deliveries of one, four and one fruit packages across quotas of two, three and one produce one session gaining variety, one losing and one unchanged.",
+    "limit": "Totals count distinct item codes. A gain in one category can cancel a loss in another, and a single package counts as a choice."
+  },
+  "upgrade": {
+    "table": "itemVariety",
+    "title": "Spread choices across pickup sessions",
+    "guide": "Read change to see where the number of different items rises or falls. Use mixedPacking for the exact packages to stage without changing category quotas.",
+    "example": "Morning receives three peas and one corn, while Evening receives one of each. Both still receive four and two vegetable packages respectively.",
+    "change": "Added an alternative item mix using the same category quotas and the same number of packages of each item.",
+    "limit": "Rounding follows session order on a tie. More variety on the shelf does not guarantee every visitor sees every item."
+  },
+  "tip": "Check how many visitors could receive a unit in each category. A session with one soap package counts as offering supplies even if six visitors would go without."
+}

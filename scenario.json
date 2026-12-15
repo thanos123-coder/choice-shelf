@@ -1,0 +1,69 @@
+{
+  "title": "Evening visits overtake morning visits",
+  "note": "With seven evening visits and six morning visits, the single soap package goes to the evening under proportional allocation. Evening pickup gets three categories and ten units, compared with one category and five units under first come.",
+  "input": {
+    "stock": [
+      {
+        "item": "Peas",
+        "category": "Vegetables",
+        "units": 4
+      },
+      {
+        "item": "Corn",
+        "category": "Vegetables",
+        "units": 2
+      },
+      {
+        "item": "Rice",
+        "category": "Grains",
+        "units": 11
+      },
+      {
+        "item": "Soap",
+        "category": "Supplies",
+        "units": 1
+      }
+    ],
+    "sessions": [
+      {
+        "session": "Morning",
+        "visits": 6
+      },
+      {
+        "session": "Evening",
+        "visits": 7
+      }
+    ]
+  },
+  "table": "variety",
+  "expected": [
+    {
+      "policy": "Proportional",
+      "session": "Morning",
+      "visits": 6,
+      "categories": 2,
+      "units": 8
+    },
+    {
+      "policy": "Proportional",
+      "session": "Evening",
+      "visits": 7,
+      "categories": 3,
+      "units": 10
+    },
+    {
+      "policy": "First come",
+      "session": "Morning",
+      "visits": 6,
+      "categories": 3,
+      "units": 13
+    },
+    {
+      "policy": "First come",
+      "session": "Evening",
+      "visits": 7,
+      "categories": 1,
+      "units": 5
+    }
+  ]
+}
